@@ -7,6 +7,7 @@ __pycache__/
 *$py.class
 
 # Distribution / packaging
+data/
 build/
 dist/
 *.egg-info/
